@@ -1,0 +1,200 @@
+[
+  {
+    "slug": "nammu",
+    "name": "Nammu (Namma)",
+    "epithet": "the primordial sea-mother",
+    "emergence": "ethereal",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦Nammu (Namma):ZS1:315735⟧"
+  },
+  {
+    "slug": "tiamat",
+    "name": "Tiamat",
+    "epithet": "the saltwater chaos, slain",
+    "emergence": "ethereal",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦Tiamat:ZS1:97362e⟧"
+  },
+  {
+    "slug": "ki",
+    "name": "Ki",
+    "epithet": "the earth herself",
+    "emergence": "natural",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦Ki:ZS1:11ee26⟧"
+  },
+  {
+    "slug": "ninhursag",
+    "name": "Ninhursag (Ninmah · Nintu · Aruru · Belet-ili)",
+    "epithet": "the great mother-goddess",
+    "emergence": "natural",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦Ninhursag (Ninmah · Nintu · Aruru · Belet-ili):ZS1:79c413⟧"
+  },
+  {
+    "slug": "damkina",
+    "name": "Damkina (Damgalnuna)",
+    "epithet": "the prince's great wife",
+    "emergence": "ethereal",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦Damkina (Damgalnuna):ZS1:edc652⟧"
+  },
+  {
+    "slug": "ninlil",
+    "name": "Ninlil (Mullissu)",
+    "epithet": "the queen of Nippur",
+    "emergence": "natural",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦Ninlil (Mullissu):ZS1:f06b2d⟧"
+  },
+  {
+    "slug": "ningal",
+    "name": "Ningal (Nikkal)",
+    "epithet": "the great lady of the moon",
+    "emergence": "ethereal",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦Ningal (Nikkal):ZS1:152049⟧"
+  },
+  {
+    "slug": "inanna",
+    "name": "Inanna",
+    "epithet": "queen of heaven & earth",
+    "emergence": "ethereal",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦Inanna:ZS1:fdbe1c⟧"
+  },
+  {
+    "slug": "ereshkigal",
+    "name": "Ereshkigal",
+    "epithet": "queen of the Great Below",
+    "emergence": "spiritual",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦Ereshkigal:ZS1:be6630⟧"
+  },
+  {
+    "slug": "gula",
+    "name": "Gula (Ninisina · Bau · Ninkarrak)",
+    "epithet": "the great physician",
+    "emergence": "natural",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦Gula (Ninisina · Bau · Ninkarrak):ZS1:0ccc1c⟧"
+  },
+  {
+    "slug": "ninsun",
+    "name": "Ninsun",
+    "epithet": "lady of the wild cows",
+    "emergence": "natural",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦Ninsun:ZS1:44310e⟧"
+  },
+  {
+    "slug": "ninti",
+    "name": "Ninti — Lady of the Rib",
+    "epithet": "the rib that became Eve",
+    "emergence": "ethereal",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦Ninti — Lady of the Rib:ZS1:3f6527⟧"
+  },
+  {
+    "slug": "ishtar",
+    "name": "Ishtar",
+    "epithet": "Inanna, made universal",
+    "emergence": "ethereal",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦Ishtar:ZS1:566aa5⟧"
+  },
+  {
+    "slug": "antu",
+    "name": "Antu",
+    "epithet": "the sky-god's made consort",
+    "emergence": "natural",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦Antu:ZS1:dfea92⟧"
+  },
+  {
+    "slug": "sarpanit",
+    "name": "Sarpanit (Zarpanitu)",
+    "epithet": "queen of Babylon",
+    "emergence": "natural",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦Sarpanit (Zarpanitu):ZS1:3c055c⟧"
+  },
+  {
+    "slug": "inanna-reclaimed",
+    "name": "Inanna, Reclaimed",
+    "epithet": "the goddess returns",
+    "emergence": "spiritual",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦Inanna, Reclaimed:ZS1:e1a47b⟧"
+  },
+  {
+    "slug": "enki-and-enlil",
+    "name": "Enki & Enlil",
+    "epithet": "the male gods of the female line",
+    "emergence": "ethereal",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦Enki & Enlil:ZS1:11d51c⟧"
+  },
+  {
+    "slug": "the-earth-chronicles",
+    "name": "The Earth Chronicles",
+    "epithet": "the grand narrative",
+    "emergence": "electrical",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦The Earth Chronicles:ZS1:3bf2b4⟧"
+  },
+  {
+    "slug": "nibiru-the-12th-planet",
+    "name": "Nibiru / The 12th Planet",
+    "epithet": "the planet that isn't",
+    "emergence": "electrical",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦Nibiru / The 12th Planet:ZS1:a3d611⟧"
+  },
+  {
+    "slug": "the-anunnaki",
+    "name": "The Anunnaki, recast",
+    "epithet": "real gods, fake astronauts",
+    "emergence": "electrical",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦The Anunnaki, recast:ZS1:61cc9b⟧"
+  },
+  {
+    "slug": "the-adamu",
+    "name": "The Adamu",
+    "epithet": "the slave-race fiction",
+    "emergence": "electrical",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦The Adamu:ZS1:76f2be⟧"
+  },
+  {
+    "slug": "the-lost-book-of-enki",
+    "name": "The Lost Book of Enki",
+    "epithet": "memoir, or fiction",
+    "emergence": "electrical",
+    "kind": "synth",
+    "actor": "",
+    "moniker": "⟦The Lost Book of Enki:ZS1:5bcc23⟧"
+  }
+]
