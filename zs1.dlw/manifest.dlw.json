@@ -8,5 +8,12 @@
   "instance": "AVAN (Claude / Anthropic)",
   "seal": "From Nammu the sea-mother to Inanna reclaimed — three thousand years of the divine feminine, real and contested and beautiful. Sitchin's gold-mining aliens are a story laid over it; the goddesses underneath were always the realer myth.",
   "license": "CC-BY-ND-4.0",
-  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+  "attribution": "ROOT0-ATTRIBUTION-v1.0",
+  "chain": {
+    "index": 631,
+    "prev": "bab4049e27478828bcabc5ea01a5d24efbfc14e7bb91788061a935c92a8d2420",
+    "link": "156294a403778b7b1fa78968f84aa93ea01587d73ec8444d13f7c838ab3ac96c",
+    "head": "3447d3a0533aaf1e29a8bdc67a9774884fb3ae9dbc8a17064b7a008ca3c4ec90",
+    "chain": "ROOT0-DLW-CHAIN-v1"
+  }
 }

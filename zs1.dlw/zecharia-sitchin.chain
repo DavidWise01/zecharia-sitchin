@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 631
+slug  : zecharia-sitchin
+seal  : abc1a72bb1231f9d46ab9c0c063208d2795cbb4d3c91d94e7d3eaeca5b558dfb
+prev  : bab4049e27478828bcabc5ea01a5d24efbfc14e7bb91788061a935c92a8d2420
+link  : 156294a403778b7b1fa78968f84aa93ea01587d73ec8444d13f7c838ab3ac96c
+head  : 3447d3a0533aaf1e29a8bdc67a9774884fb3ae9dbc8a17064b7a008ca3c4ec90
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
